@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="802" height="206" viewBox="0 0 802 206" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" role="img" aria-labelledby="t">
-<title id="t">Contribuições nos últimos 12 meses: GitHub 4.452 e Bitbucket 14.315</title>
+<title id="t">Contribuições nos últimos 12 meses: GitHub 4.461 e Bitbucket 14.360</title>
 <rect x="0.5" y="0.5" width="801" height="205" rx="4.5" fill="#0D1117"/>
-<text x="25" y="30" fill="#3FCB5F" font-size="18" font-weight="600">18.767 contribuições nos últimos 12 meses</text>
-<text x="782" y="30" fill="#8B949E" font-size="12.5" text-anchor="end">GitHub <tspan fill="#FFFFFF" font-weight="700">4.452</tspan>  ·  Bitbucket <tspan fill="#FFFFFF" font-weight="700">14.315</tspan></text>
+<text x="25" y="30" fill="#3FCB5F" font-size="18" font-weight="600">18.821 contribuições nos últimos 12 meses</text>
+<text x="782" y="30" fill="#8B949E" font-size="12.5" text-anchor="end">GitHub <tspan fill="#FFFFFF" font-weight="700">4.461</tspan>  ·  Bitbucket <tspan fill="#FFFFFF" font-weight="700">14.360</tspan></text>
 <rect x="40" y="62" width="11" height="11" rx="2" fill="#161B22"><title>21/12/2025: 0</title></rect>
 <rect x="40" y="76" width="11" height="11" rx="2" fill="#161B22"><title>22/12/2025: 0</title></rect>
 <rect x="40" y="90" width="11" height="11" rx="2" fill="#123D23"><title>23/12/2025: 1</title></rect>
@@ -293,11 +293,11 @@
 <rect x="586" y="132" width="11" height="11" rx="2" fill="#2A9D4B"><title>25/09/2026: 64</title></rect>
 <rect x="586" y="146" width="11" height="11" rx="2" fill="#3FCB5F"><title>26/09/2026: 313</title></rect>
 <rect x="600" y="62" width="11" height="11" rx="2" fill="#3FCB5F"><title>27/09/2026: 303</title></rect>
-<rect x="600" y="76" width="11" height="11" rx="2" fill="#3FCB5F"><title>28/09/2026: 134</title></rect>
+<rect x="600" y="76" width="11" height="11" rx="2" fill="#3FCB5F"><title>28/09/2026: 133</title></rect>
 <rect x="600" y="90" width="11" height="11" rx="2" fill="#3FCB5F"><title>29/09/2026: 145</title></rect>
 <rect x="600" y="104" width="11" height="11" rx="2" fill="#3FCB5F"><title>30/09/2026: 108</title></rect>
-<rect x="600" y="118" width="11" height="11" rx="2" fill="#2A9D4B"><title>01/10/2026: 44</title></rect>
-<rect x="600" y="132" width="11" height="11" rx="2" fill="#3FCB5F"><title>02/10/2026: 81</title></rect>
+<rect x="600" y="118" width="11" height="11" rx="2" fill="#2A9D4B"><title>01/10/2026: 43</title></rect>
+<rect x="600" y="132" width="11" height="11" rx="2" fill="#3FCB5F"><title>02/10/2026: 80</title></rect>
 <rect x="600" y="146" width="11" height="11" rx="2" fill="#3FCB5F"><title>03/10/2026: 120</title></rect>
 <text x="614" y="54" fill="#8B949E" font-size="10">out</text>
 <rect x="614" y="62" width="11" height="11" rx="2" fill="#2A9D4B"><title>04/10/2026: 44</title></rect>
@@ -380,7 +380,8 @@
 <rect x="754" y="132" width="11" height="11" rx="2" fill="#123D23"><title>18/12/2026: 2</title></rect>
 <rect x="754" y="146" width="11" height="11" rx="2" fill="#123D23"><title>19/12/2026: 12</title></rect>
 <rect x="768" y="62" width="11" height="11" rx="2" fill="#1B6B37"><title>20/12/2026: 28</title></rect>
-<rect x="768" y="76" width="11" height="11" rx="2" fill="#161B22"><title>21/12/2026: 0</title></rect>
+<rect x="768" y="76" width="11" height="11" rx="2" fill="#2A9D4B"><title>21/12/2026: 57</title></rect>
+<rect x="768" y="90" width="11" height="11" rx="2" fill="#161B22"><title>22/12/2026: 0</title></rect>
 <text x="32" y="85" fill="#8B949E" font-size="10" text-anchor="end">seg</text>
 <text x="32" y="113" fill="#8B949E" font-size="10" text-anchor="end">qua</text>
 <text x="32" y="141" fill="#8B949E" font-size="10" text-anchor="end">sex</text>
