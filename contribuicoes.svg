@@ -380,6 +380,7 @@
 <rect x="754" y="132" width="11" height="11" rx="2" fill="#123D23"><title>25/12/2026: 2</title></rect>
 <rect x="754" y="146" width="11" height="11" rx="2" fill="#161B22"><title>26/12/2026: 0</title></rect>
 <rect x="768" y="62" width="11" height="11" rx="2" fill="#161B22"><title>27/12/2026: 0</title></rect>
+<rect x="768" y="76" width="11" height="11" rx="2" fill="#161B22"><title>28/12/2026: 0</title></rect>
 <text x="32" y="85" fill="#8B949E" font-size="10" text-anchor="end">seg</text>
 <text x="32" y="113" fill="#8B949E" font-size="10" text-anchor="end">qua</text>
 <text x="32" y="141" fill="#8B949E" font-size="10" text-anchor="end">sex</text>
